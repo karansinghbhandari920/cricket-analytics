@@ -78,7 +78,7 @@ h1, h2, h3 {
 
 @st.cache_data
 def load_csv():
-    return pd.read_csv("all_matches.csv")
+    return pd.read_csv("sample.csv")
 
 
 with st.spinner("🏏 Loading Match Data..."):
